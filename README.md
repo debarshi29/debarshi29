@@ -1,43 +1,31 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:1a0a00,100:2d1208&height=140&section=header&text=debarshi%20chakraborty&fontSize=38&fontColor=ff6b4a&fontAlignY=60&animation=fadeIn" />
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&duration=3000&pause=1000&color=666666&center=true&vCenter=true&width=700&height=28&lines=mechanistic+interpretability+%C2%B7+multi-agent+systems+%C2%B7+distributed+systems" />
-<br/>
-<p align="center" style="max-width:640px">
+
+<a href="https://debarshi29.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Debarshi Chakraborty: mechanistic interpretability, multi-agent systems, distributed systems"></picture></a>
+
 <i>drawn to the gap between what neural networks do — and why they do it</i>
-</p>
-<br/>
-<a href="https://debarshi29.github.io"><img src="https://img.shields.io/badge/portfolio-0d0d0d?style=for-the-badge&logo=firefox&logoColor=ff6b4a" /></a>
-<a href="https://linkedin.com/in/debarshi29"><img src="https://img.shields.io/badge/linkedin-0d0d0d?style=for-the-badge&logo=linkedin&logoColor=ff6b4a" /></a>
-<a href="mailto:debarshi2933@gmail.com"><img src="https://img.shields.io/badge/mail-0d0d0d?style=for-the-badge&logo=gmail&logoColor=ff6b4a" /></a>
-<br/><br/>
-<img src="https://img.shields.io/badge/Ernst%20%26%20Young%20LLP-ff6b4a?style=for-the-badge" />
-<br/>
-<img src="https://img.shields.io/badge/Associate%20Consultant%20%C2%B7%20GenAI%20Engineer-1a0a00?style=flat-square" />
-&nbsp;
-<img src="https://img.shields.io/badge/Ex--AI%2FML%20Engineer-Rezolve%20AI-666666?style=flat-square&labelColor=1a0a00" />
+
+<a href="https://debarshi29.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"><img src="assets/portfolio-light.svg" alt="Portfolio"></picture></a>
+<a href="https://linkedin.com/in/debarshi29"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn"></picture></a>
+<a href="mailto:debarshi2933@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mail-dark.svg"><img src="assets/mail-light.svg" alt="Mail"></picture></a>
+
+<img src="assets/ey.svg" alt="Ernst & Young LLP">
+<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/role-dark.svg"><img src="assets/role-light.svg" alt="Associate Consultant, GenAI Engineer"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/rezolve-dark.svg"><img src="assets/rezolve-light.svg" alt="Previously AI/ML Intern at Rezolve Ai"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg"><img src="assets/rule-light.svg" alt=""></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="Python, Java, Rust, PyTorch, scikit-learn, pandas, Azure, Google Cloud, Databricks, Spark, MLflow, Polars, FastAPI, Docker, Redis, Neo4j, Streamlit, Dask"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/langgraph-dark.svg"><img src="assets/langgraph-light.svg" alt="LangGraph"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/langchain-dark.svg"><img src="assets/langchain-light.svg" alt="LangChain"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/langmem-dark.svg"><img src="assets/langmem-light.svg" alt="LangMem"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/mcp-dark.svg"><img src="assets/mcp-light.svg" alt="MCP"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/xgboost-dark.svg"><img src="assets/xgboost-light.svg" alt="XGBoost"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/gnns-dark.svg"><img src="assets/gnns-light.svg" alt="GNNs"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sql-dark.svg"><img src="assets/sql-light.svg" alt="SQL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/langfuse-dark.svg"><img src="assets/langfuse-light.svg" alt="Langfuse"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/qdrant-dark.svg"><img src="assets/qdrant-light.svg" alt="Qdrant"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/weaviate-dark.svg"><img src="assets/weaviate-light.svg" alt="Weaviate"></picture>
+
 </div>
-<br/>
-
----
-
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=py,java,rust,pytorch,sklearn,opencv&theme=dark&perline=6" />
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=azure,docker,kubernetes,redis,postgres,git&theme=dark&perline=6" />
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=fastapi,mongodb,postman,github,vscode,linux&theme=dark&perline=6" />
-<br/><br/>
-<a href="https://github.com/debarshi29"><img src="https://img.shields.io/badge/LangGraph-1a0a00?style=flat-square&logo=langchain&logoColor=ff6b4a" /></a>
-<a href="https://github.com/debarshi29"><img src="https://img.shields.io/badge/LangChain-1a0a00?style=flat-square&logo=langchain&logoColor=ff6b4a" /></a>
-<a href="https://github.com/debarshi29"><img src="https://img.shields.io/badge/Semantic%20Kernel-1a0a00?style=flat-square&logo=microsoft&logoColor=ff6b4a" /></a>
-<a href="https://github.com/debarshi29"><img src="https://img.shields.io/badge/MLflow-1a0a00?style=flat-square&logo=mlflow&logoColor=ff6b4a" /></a>
-<a href="https://github.com/debarshi29"><img src="https://img.shields.io/badge/Databricks-1a0a00?style=flat-square&logo=databricks&logoColor=ff6b4a" /></a>
-<a href="https://github.com/debarshi29"><img src="https://img.shields.io/badge/pgvector-1a0a00?style=flat-square&logo=postgresql&logoColor=ff6b4a" /></a>
-<a href="https://github.com/debarshi29"><img src="https://img.shields.io/badge/PySpark-1a0a00?style=flat-square&logo=apachespark&logoColor=ff6b4a" /></a>
-<a href="https://github.com/debarshi29"><img src="https://img.shields.io/badge/dbt-1a0a00?style=flat-square&logo=dbt&logoColor=ff6b4a" /></a>
-<a href="https://github.com/debarshi29"><img src="https://img.shields.io/badge/Delta%20Lake-1a0a00?style=flat-square&logo=databricks&logoColor=ff6b4a" /></a>
-<a href="https://github.com/debarshi29"><img src="https://img.shields.io/badge/MCP-1a0a00?style=flat-square&logoColor=ff6b4a" /></a>
-</div>
-<br/>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2d1208,50:1a0a00,100:0d0d0d&height=100&section=footer" />
